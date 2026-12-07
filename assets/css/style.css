@@ -67,7 +67,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .dropcap{float:right;font-family:var(--ff-serif);font-weight:700;font-size:4.1em;line-height:.78;padding-inline-end:.12em;margin-top:.06em;color:var(--terra)}
 
 .band{margin:0}
-.band img{width:100%;height:clamp(280px,44vw,560px);object-fit:cover;object-position:center top;filter:grayscale(.15) contrast(1.02);
+.band img{width:100%;height:clamp(280px,44vw,560px);object-fit:cover;object-position:center 22%;filter:grayscale(.15) contrast(1.02);
   clip-path:inset(0 0 100% 0);transition:clip-path .9s var(--ease)}
 .band.in img{clip-path:inset(0 0 0 0)}
 .cap{margin-top:.6rem;font-size:13px;line-height:1.7;color:var(--grey)}
@@ -131,7 +131,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .page{grid-template-columns:1fr}
   .margin{position:static;border-top:1px solid var(--ink)}
   .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:0 1rem}
-  .metric{border-bottom:0;padding:.6rem 0}
+  .metric{border-bottom:0;padding:.6rem 0;opacity:1}
   .metric+.metric{border-inline-start:1px solid var(--rule);padding-inline-start:1rem}
   .rail{display:none}
   .band img{height:clamp(220px,52vw,380px)}
